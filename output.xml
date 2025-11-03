@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.3 on linux)" generated="2025-11-03T19:17:02.272782" rpa="false" schemaversion="5">
+<suite id="s1" name="Open Settings" source="/home/febi/qa-mobile-automation/testcases/open_settings.robot">
+<test id="s1-t1" name="Open Android Settings App" line="13">
+<kw name="Open Application" owner="AppiumLibrary">
+<kw name="Capture Page Screenshot" owner="AppiumLibrary">
+<msg time="2025-11-03T19:17:02.490990" level="FAIL">No application is open</msg>
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<status status="FAIL" start="2025-11-03T19:17:02.490712" elapsed="0.006238">No application is open</status>
+</kw>
+<msg time="2025-11-03T19:17:02.497652" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg time="2025-11-03T19:17:02.497836" level="FAIL">WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:139:49)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:295:15
+    at param (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:600:14)
+    at param (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:610:14)
+    at processParams (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:664:3)
+    at next (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at logger (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/morgan/index.js:144:5)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at trimPrefix (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)</msg>
+<arg>${REMOTE_URL}</arg>
+<arg>platformName=${PLATFORM_NAME}</arg>
+<arg>deviceName=${DEVICE_NAME}</arg>
+<arg>automationName=${AUTOMATION_NAME}</arg>
+<arg>appPackage=${APP_PACKAGE}</arg>
+<arg>appActivity=${APP_ACTIVITY}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="FAIL" start="2025-11-03T19:17:02.460743" elapsed="0.037720">WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:139:49)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+...s/node/v20.19.5/lib/node_modules/appium/node_modules/morgan/index.js:144:5)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at trimPrefix (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2025-11-03T19:17:02.498640" elapsed="0.000025"/>
+</kw>
+<kw name="Close Application" owner="AppiumLibrary">
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="NOT RUN" start="2025-11-03T19:17:02.498764" elapsed="0.000017"/>
+</kw>
+<status status="FAIL" start="2025-11-03T19:17:02.460009" elapsed="0.038939">WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:139:49)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+...s/node/v20.19.5/lib/node_modules/appium/node_modules/morgan/index.js:144:5)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at trimPrefix (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)</status>
+</test>
+<test id="s1-t2" name="Open Settings App" line="32">
+<kw name="Open Application" owner="AppiumLibrary">
+<kw name="Capture Page Screenshot" owner="AppiumLibrary">
+<msg time="2025-11-03T19:17:02.506267" level="FAIL">No application is open</msg>
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<status status="FAIL" start="2025-11-03T19:17:02.506062" elapsed="0.000773">No application is open</status>
+</kw>
+<msg time="2025-11-03T19:17:02.507581" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg time="2025-11-03T19:17:02.507768" level="FAIL">WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:139:49)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:295:15
+    at param (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:600:14)
+    at param (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:610:14)
+    at processParams (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:664:3)
+    at next (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at logger (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/morgan/index.js:144:5)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at trimPrefix (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)</msg>
+<arg>http://localhost:4723/wd/hub</arg>
+<arg>platformName=${PLATFORM}</arg>
+<arg>deviceName=${DEVICE_NAME}</arg>
+<arg>appPackage=${APP_PACKAGE}</arg>
+<arg>appActivity=${APP_ACTIVITY}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="FAIL" start="2025-11-03T19:17:02.499498" elapsed="0.008749">WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:139:49)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+...s/node/v20.19.5/lib/node_modules/appium/node_modules/morgan/index.js:144:5)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at trimPrefix (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2025-11-03T19:17:02.508435" elapsed="0.000024"/>
+</kw>
+<kw name="Close Application" owner="AppiumLibrary" type="TEARDOWN">
+<kw name="Capture Page Screenshot" owner="AppiumLibrary">
+<msg time="2025-11-03T19:17:02.508880" level="FAIL">No application is open</msg>
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<status status="FAIL" start="2025-11-03T19:17:02.508777" elapsed="0.000358">No application is open</status>
+</kw>
+<msg time="2025-11-03T19:17:02.509699" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg time="2025-11-03T19:17:02.509812" level="FAIL">No application is open</msg>
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="FAIL" start="2025-11-03T19:17:02.508664" elapsed="0.001316">No application is open</status>
+</kw>
+<status status="FAIL" start="2025-11-03T19:17:02.499270" elapsed="0.010773">WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:139:49)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+...s/node/v20.19.5/lib/node_modules/appium/node_modules/morgan/index.js:144:5)
+    at Layer.handleRequest (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at trimPrefix (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/home/febi/.nvm/versions/node/v20.19.5/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+
+Also teardown failed:
+No application is open</status>
+</test>
+<status status="FAIL" start="2025-11-03T19:17:02.273382" elapsed="0.237020"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Open Settings" id="s1" pass="0" fail="2" skip="0">Open Settings</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-11-03T19:17:02.497652" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg time="2025-11-03T19:17:02.507581" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg time="2025-11-03T19:17:02.509699" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+</errors>
+</robot>

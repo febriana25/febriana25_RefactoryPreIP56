@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.3 on linux)" generated="2025-11-03T20:06:47.155791" rpa="false" schemaversion="5">
+<suite id="s1" name="Open Settings" source="/home/febi/qa-mobile-automation/testcases/open_settings.robot">
+<test id="s1-t1" name="Open Android Settings App" line="13">
+<kw name="Open Application" owner="AppiumLibrary">
+<msg time="2025-11-03T20:06:47.296694" level="DEBUG">POST http://127.0.0.1:4723/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'platformName': 'Android', 'appium:deviceName': 'RR8T901SLBY', 'appium:automationName': 'UiAutomator2', 'appium:appPackage': 'com.android.settings', 'appium:appActivity': '.Settings'}}}</msg>
+<msg time="2025-11-03T20:06:47.297041" level="DEBUG">Starting new HTTP connection (1): 127.0.0.1:4723</msg>
+<msg time="2025-11-03T20:07:01.272795" level="DEBUG">http://127.0.0.1:4723 "POST /session HTTP/1.1" 200 0</msg>
+<msg time="2025-11-03T20:07:01.272967" level="DEBUG">Remote response: status=200 | data={"value":{"capabilities":{"platformName":"Android","deviceName":"RR8T901SLBY","automationName":"UiAutomator2","appPackage":"com.android.settings","appActivity":".Settings","platform":"LINUX","webStorageEnabled":false,"takesScreenshot":true,"javascriptEnabled":true,"databaseEnabled":false,"networkConnectionEnabled":true,"locationContextEnabled":false,"warnings":{},"desired":{"platformName":"Android","deviceName":"RR8T901SLBY","automationName":"UiAutomator2","appPackage":"com.android.settings","appActivity":".Settings"},"deviceUDID":"RR8T901SLBY","pixelRatio":"2.8125","statBarHeight":66,"viewportRect":{"left":0,"top":66,"width":1080,"height":2342},"deviceApiLevel":34,"platformVersion":"14","deviceManufacturer":"samsung","deviceModel":"SM-A235F","deviceScreenSize":"1080x2408","deviceScreenDensity":450},"sessionId":"9f2d61d0-db69-4880-885e-e8fc499b505c"}} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '863', 'ETag': 'W/"35f-huEQ9vDQzSUZ5IpxsI2OS5NOtXU"', 'Date': 'Mon, 03 Nov 2025 13:07:01 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2025-11-03T20:07:01.273061" level="DEBUG">Finished Request</msg>
+<msg time="2025-11-03T20:07:01.274569" level="DEBUG">Opened application with session id 9f2d61d0-db69-4880-885e-e8fc499b505c</msg>
+<arg>${REMOTE_URL}</arg>
+<arg>platformName=${PLATFORM_NAME}</arg>
+<arg>deviceName=${DEVICE_NAME}</arg>
+<arg>automationName=${AUTOMATION_NAME}</arg>
+<arg>appPackage=${APP_PACKAGE}</arg>
+<arg>appActivity=${APP_ACTIVITY}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2025-11-03T20:06:47.296112" elapsed="13.978570"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-03T20:07:04.275414" level="INFO">Slept 3 seconds.</msg>
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-03T20:07:01.275094" elapsed="3.000452"/>
+</kw>
+<kw name="Close Application" owner="AppiumLibrary">
+<msg time="2025-11-03T20:07:04.276966" level="DEBUG">Closing application with session id 9f2d61d0-db69-4880-885e-e8fc499b505c</msg>
+<msg time="2025-11-03T20:07:04.277133" level="DEBUG">DELETE http://127.0.0.1:4723/session/9f2d61d0-db69-4880-885e-e8fc499b505c {}</msg>
+<msg time="2025-11-03T20:07:04.277603" level="DEBUG">Starting new HTTP connection (1): 127.0.0.1:4723</msg>
+<msg time="2025-11-03T20:07:09.086509" level="DEBUG">http://127.0.0.1:4723 "DELETE /session/9f2d61d0-db69-4880-885e-e8fc499b505c HTTP/1.1" 200 0</msg>
+<msg time="2025-11-03T20:07:09.086683" level="DEBUG">Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-9/1BuKMgFObM1mWJm+YjxtXJnUM"', 'Date': 'Mon, 03 Nov 2025 13:07:09 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2025-11-03T20:07:09.086776" level="DEBUG">Finished Request</msg>
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="PASS" start="2025-11-03T20:07:04.275873" elapsed="4.811070"/>
+</kw>
+<status status="PASS" start="2025-11-03T20:06:47.295479" elapsed="21.791680"/>
+</test>
+<status status="PASS" start="2025-11-03T20:06:47.156492" elapsed="21.931230"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Open Settings" id="s1" pass="1" fail="0" skip="0">Open Settings</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
