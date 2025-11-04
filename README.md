@@ -15,12 +15,12 @@ Di dalamnya terdapat folder-folder: `resources`, `testcases`, serta artefak hasi
 └── README.md          # Dokumen ini
 ```
 
-## 🛠 Teknologi & Framework
+## Teknologi & Framework
 - [Robot Framework](https://robotframework.org/) sebagai kerangka kerja pengujian otomatis  
 - HTML/CSS untuk tampilan laporan hasil pengujian  
 - Bahasa utama: HTML dengan sedikit skrip Robot Framework
 
-## 🚀 Cara Instalasi & Penggunaan
+## Cara Instalasi & Penggunaan
 1. Clone repository ini  
    ```bash
    git clone https://github.com/febriana25/febriana25_RefactoryPreIP56.git
@@ -39,7 +39,7 @@ Di dalamnya terdapat folder-folder: `resources`, `testcases`, serta artefak hasi
    ```
    Setelah eksekusi selesai, laporan `report.html`, log `log.html`, dan `output.xml` akan dihasilkan di root proyek.
 
-## ✅ Hasil & Laporan
+## Hasil & Laporan
 - `report.html`: ringkasan hasil pengujian dalam format HTML  
 - `log.html`: log eksekusi mendetail dalam format HTML  
 - `output.xml`: file XML yang bisa digunakan untuk integrasi atau analisis lebih lanjut.
